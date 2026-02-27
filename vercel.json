@@ -1,15 +1,15 @@
-{
+Set-Content vercel.json '{
     "version": 2,
     "builds": [
         {
-            "src": "ps15_loan_system/wsgi.py",
+            "src": "vercel_app.py",
             "use": "@vercel/python"
         }
     ],
     "routes": [
         {
             "src": "/(.*)",
-            "dest": "ps15_loan_system/wsgi.py"
+            "dest": "vercel_app.py"
         }
     ]
-}
+}'
